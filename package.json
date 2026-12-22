@@ -30,7 +30,7 @@
     "tinycolor2": "^1.4.1"
   },
   "dependencies": {
-    "markdown-it": "^12.3.2",
+    "markdown-it": "^15.2.0",
     "showdown": "^1.9.1"
   }
 }
