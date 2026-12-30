@@ -23,7 +23,7 @@
   "homepage": "https://github.com/berezovskycom/Awesome-Design-Tools#readme",
   "devDependencies": {
     "express": "^4.22.3",
-    "html-minifier": "^3.5.21",
+    "html-minifier": "^5.6.4",
     "i": "^0.3.7",
     "jsdom": "^16.7.0",
     "npm": "^12.2.3",
